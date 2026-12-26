@@ -24,6 +24,6 @@ export default [
     }
   },
   {
-    ignores: ['node_modules/**', 'coverage/**', '.vitest/**', 'data/**']
+    ignores: ['node_modules/**', 'coverage/**', 'dist/**', '.vitest/**', 'data/**']
   }
 ];

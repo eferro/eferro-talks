@@ -1,5 +1,6 @@
 node_modules
 coverage
+dist
 .vitest
 data
 package-lock.json
@@ -7,3 +8,6 @@ package-lock.json
 *.backup
 .agents
 .claude
+*.mp3
+*.mp4
+*.mkv

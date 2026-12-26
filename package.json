@@ -1,11 +1,11 @@
 {
   "name": "eferro-talks",
   "version": "1.0.0",
-  "description": "A minimalist static site showcasing Eduardo Ferro's talks and presentations",
+  "description": "Redirects from the old eferro-talks site to eferro.net",
   "type": "module",
   "scripts": {
     "start": "http-server -p 8000 -c-1",
-    "build": "node scripts/build-talks.js",
+    "build": "node scripts/build-redirects.js",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",

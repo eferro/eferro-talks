@@ -16,3 +16,6 @@ coverage/
 talks/
 sitemap.xml
 robots.txt
+
+# Generated redirects (built by scripts/build-redirects.js)
+dist/
